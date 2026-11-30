@@ -47,5 +47,3 @@ file.
 
 02: The Python Logo has been adapted from
 [https://commons.wikimedia.org/wiki/File:Python-logo-notext.svg](https://commons.wikimedia.org/wiki/File:Python-logo-notext.svg)
-
-03: The Single Layer Perceptron Logo has been adapted from [https://thenounproject.com/browse/icons/term/perceptron/](https://thenounproject.com/browse/icons/term/perceptron/)
