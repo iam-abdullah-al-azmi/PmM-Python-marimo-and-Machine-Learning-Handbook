@@ -1,6 +1,6 @@
 # PmM: Python, marimo and Machine Learning Handbook
 
-![Python x marimo](python-marimo-banner.png)
+![Python x marimo](python-marimo-machine-learning-banner.png)
 
 ## Summary
 

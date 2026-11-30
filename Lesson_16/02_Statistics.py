@@ -126,11 +126,10 @@ def _(mo):
 
 @app.cell
 def _():
+    import matplotlib.pyplot as plt
     import numpy as np
     import pandas as pd
-
     import seaborn as sns
-    import matplotlib.pyplot as plt
 
     return np, pd, plt, sns
 
